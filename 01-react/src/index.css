@@ -1,0 +1,21 @@
+/* Navbar container */
+.nav {
+  background-color: #282c34;
+  height: 60px;
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  padding: 0 20px;
+}
+
+/* Card Container */
+.card {
+  width: 300px;
+  background: #5d4040;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 12px rgba(5, 3, 3, 0.1);
+  text-align: center;
+  transition: 0.3s ease;
+  margin: 20px;
+}
